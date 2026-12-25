@@ -5,6 +5,10 @@ interface UpdateHistoryList {
 
 export const updateHistoryList: UpdateHistoryList[] = [
   {
+    date: "2026/12/25",
+    desc: "プレシャスシーンに[よそ見厳禁]九重忍を暫定値で追加。[Ｃｏｍｅ！]神楽坂砂夜の減衰係数を変更。",
+  },
+  {
     date: "2026/11/26",
     desc: "散策♪聖櫻ワールドの天気データを2026年11月版に差し替え。",
   },
