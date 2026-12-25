@@ -57,6 +57,14 @@ import {
   columnDefBoardRewardRound202606,
 } from "@/features/archives/board/table-column-defs/rewardRound202606";
 import {
+  RowDataBoardRewardTotal202611,
+  columnDefBoardRewardTotal202611,
+} from "@/features/archives/board/table-column-defs/rewardTotal202611";
+import {
+  RowDataBoardRewardRound202611,
+  columnDefBoardRewardRound202611,
+} from "@/features/archives/board/table-column-defs/rewardRound202611";
+import {
   RowDataBoardPoint,
   columnDefBoardPoint,
 } from "@/features/archives/board/table-column-defs/point";
@@ -193,6 +201,20 @@ export default function BoardTable(props: Props) {
         <GenericCollapseTable<RowDataBoardRewardRound202606>
           {...props}
           columnDef={columnDefBoardRewardRound202606}
+        />
+      );
+    case "boardRewardTotal202611":
+      return (
+        <GenericCollapseTable<RowDataBoardRewardTotal202611>
+          {...props}
+          columnDef={columnDefBoardRewardTotal202611}
+        />
+      );
+    case "boardRewardRound202611":
+      return (
+        <GenericCollapseTable<RowDataBoardRewardRound202611>
+          {...props}
+          columnDef={columnDefBoardRewardRound202611}
         />
       );
     case "boardPoint":
